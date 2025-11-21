@@ -1,0 +1,12 @@
+{
+    "snowflake_config_obj": {
+      "user": "",
+      "role": "",
+      "password": "",
+      "account": "",
+      "warehouse": "",
+      "database": "",
+      "schema": ""
+    }
+  }
+  
